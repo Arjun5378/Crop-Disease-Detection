@@ -1,0 +1,1288 @@
+{
+  "plant_diseases": {
+    "Pepper_bell_Bacterial_spot": {
+      "disease_name": "Bacterial Spot",
+      "plant_type": "Pepper",
+      "severity": "High",
+      "description": "Bacterial spot is a common disease of pepper plants caused by Xanthomonas bacteria. It affects leaves, stems, and fruits, causing water-soaked lesions that turn brown and necrotic.",
+      "symptoms": [
+        "Small, water-soaked spots on leaves",
+        "Spots enlarge and turn brown with yellow halos",
+        "Leaf yellowing and premature leaf drop",
+        "Raised, scabby lesions on fruits",
+        "Stem cankers in severe cases"
+      ],
+      "causes": [
+        "Xanthomonas campestris pv. vesicatoria bacteria",
+        "Warm, wet weather conditions",
+        "Overhead irrigation",
+        "Infected seeds or transplants",
+        "Poor air circulation"
+      ],
+      "care_recommendations": [
+        "Remove and destroy infected plants immediately",
+        "Avoid overhead watering to reduce leaf wetness",
+        "Practice 2-3 year crop rotation with non-host plants",
+        "Use certified disease-free seeds and transplants",
+        "Sanitize tools and equipment between uses"
+      ],
+      "treatment_plan": [
+        "Immediate isolation of infected plants",
+        "Apply copper-based bactericide every 7-10 days",
+        "Remove severely infected leaves and fruits",
+        "Monitor nearby plants daily for symptoms",
+        "Implement preventive spray program for healthy plants"
+      ],
+      "organic_treatments": [
+        "Copper fungicide sprays (fixed copper)",
+        "Bacillus subtilis products (Serenade)",
+        "Neem oil solution (1-2%) weekly applications",
+        "Garlic and chili spray (blend 10 garlic cloves + 3 hot peppers in 1L water)",
+        "Compost tea foliar spray every 14 days"
+      ],
+      "chemical_treatments": [
+        "Copper hydroxide (Kocide 3000) at 0.75-1.5 lb/A",
+        "Streptomycin sulfate (Agri-Mycin 17) at 0.5-1 lb/A",
+        "Oxytetracycline (Mycoshield) at 0.5-0.75 lb/A",
+        "Mancozeb + copper combinations for enhanced protection",
+        "Acibenzolar-S-methyl (Actigard) as plant activator"
+      ],
+      "supplements": {
+        "organic": [
+          "Seaweed extract for plant vigor",
+          "Compost tea for microbial diversity",
+          "Fish emulsion for nitrogen boost",
+          "Kelp meal for stress resistance"
+        ],
+        "chemical": [
+          "Balanced NPK fertilizer (10-10-10)",
+          "Calcium nitrate for cell wall strength",
+          "Potassium sulfate for disease resistance",
+          "Complete micronutrient package"
+        ],
+        "micronutrients": [
+          "Boron for cell development",
+          "Zinc for enzyme systems",
+          "Manganese for photosynthesis",
+          "Copper for plant defense mechanisms"
+        ]
+      },
+      "prevention_tips": [
+        "Use certified disease-free seeds from reputable sources",
+        "Hot water treat seeds at 122°F (50°C) for 25 minutes",
+        "Avoid working with plants when foliage is wet",
+        "Maintain proper plant spacing (18-24 inches)",
+        "Control weed hosts around growing area"
+      ],
+      "recovery_time": "3-6 weeks with aggressive treatment",
+      "success_rate": "60-70% with early intervention",
+      "risk_factors": [
+        "High humidity (>85%)",
+        "Temperatures between 75-85°F (24-29°C)",
+        "Overhead irrigation systems",
+        "Poor soil drainage",
+        "High plant density"
+      ],
+      "seasonality": [
+        "Spring and summer",
+        "Peaks during warm, rainy periods",
+        "Can occur year-round in greenhouse conditions"
+      ]
+    },
+
+    "Pepper_bell_healthy": {
+      "disease_name": "Healthy",
+      "plant_type": "Pepper",
+      "severity": "None",
+      "description": "Healthy pepper plant showing no signs of disease or stress. Characterized by vigorous growth, deep green leaves, and proper fruit development.",
+      "symptoms": [
+        "Vibrant green foliage without spots",
+        "Strong, upright growth habit",
+        "Regular flowering and fruit set",
+        "No discoloration or deformities"
+      ],
+      "causes": [
+        "Proper cultural practices",
+        "Good growing conditions",
+        "Adequate nutrition and water",
+        "Effective pest management"
+      ],
+      "care_recommendations": [
+        "Maintain current care routine and monitoring",
+        "Continue proper watering schedule (deep, infrequent watering)",
+        "Apply balanced fertilization every 4-6 weeks",
+        "Regular scouting for early pest detection",
+        "Maintain soil pH between 6.0-6.8"
+      ],
+      "treatment_plan": [
+        "No treatment needed - focus on preventive maintenance",
+        "Continue regular monitoring program",
+        "Maintain optimal growing conditions"
+      ],
+      "organic_treatments": [
+        "Preventive neem oil application every 14-21 days",
+        "Compost tea as soil drench monthly",
+        "Beneficial insect habitat establishment"
+      ],
+      "chemical_treatments": [
+        "None required for healthy plants",
+        "Consider preventive fungicide only in high-risk areas"
+      ],
+      "supplements": {
+        "organic": [
+          "Compost (2-3 inches as top dressing)",
+          "Worm castings for soil health",
+          "Seaweed extract for stress resistance",
+          "Bone meal for phosphorus"
+        ],
+        "chemical": [
+          "Balanced 10-10-10 fertilizer",
+          "Calcium nitrate for fruit quality",
+          "Epsom salt for magnesium (if needed)"
+        ],
+        "micronutrients": [
+          "General purpose micronutrient blend",
+          "Boron for flower development",
+          "Iron for chlorophyll production"
+        ]
+      },
+      "prevention_tips": [
+        "Continue good cultural practices",
+        "Regular soil testing every 1-2 years",
+        "Practice 3-year crop rotation",
+        "Monitor weather conditions for disease pressure",
+        "Keep garden clean of plant debris"
+      ],
+      "recovery_time": "N/A - Plant is healthy",
+      "success_rate": "100% with continued care",
+      "risk_factors": [
+        "None currently - maintain preventive measures"
+      ],
+      "seasonality": [
+        "All growing seasons with proper care"
+      ]
+    },
+
+    "Potato_Early_blight": {
+      "disease_name": "Early Blight",
+      "plant_type": "Potato",
+      "severity": "Medium",
+      "description": "Early blight is a common fungal disease caused by Alternaria solani. It typically appears on older leaves first and can significantly reduce yield if not managed.",
+      "symptoms": [
+        "Small, dark brown to black spots on lower leaves",
+        "Concentric rings in spots giving 'target' appearance",
+        "Yellow halos around lesions",
+        "Premature defoliation starting from bottom",
+        "Lesions on stems and tubers in severe cases"
+      ],
+      "causes": [
+        "Alternaria solani fungus",
+        "Warm, humid conditions (68-86°F)",
+        "Frequent leaf wetness from rain/dew",
+        "Poor plant nutrition, especially nitrogen deficiency",
+        "Infected plant debris in soil"
+      ],
+      "care_recommendations": [
+        "Remove and destroy infected leaves promptly",
+        "Improve air circulation through proper spacing",
+        "Use drip irrigation instead of overhead",
+        "Apply organic mulch to prevent soil splash",
+        "Maintain balanced soil fertility"
+      ],
+      "treatment_plan": [
+        "Begin fungicide applications at first sign of disease",
+        "Repeat applications every 7-14 days depending on weather",
+        "Remove severely infected plants to prevent spread",
+        "Monitor weather conditions for disease-favorable periods",
+        "Adjust spray schedule based on disease pressure"
+      ],
+      "organic_treatments": [
+        "Copper-based fungicides (copper hydroxide or copper sulfate)",
+        "Baking soda spray (1 tbsp baking soda + 1 tsp oil + 1 gal water)",
+        "Neem oil applications every 7-10 days",
+        "Compost tea foliar spray for plant health",
+        "Bacillus subtilis products for biological control"
+      ],
+      "chemical_treatments": [
+        "Chlorothalonil (Bravo Weather Stik) at 1.5-2 pt/A",
+        "Mancozeb (Dithane F-45) at 1.5-2 lb/A",
+        "Azoxystrobin (Quadris) at 6.2-15.4 fl oz/A",
+        "Pyraclostrobin (Headline) at 6-12 fl oz/A",
+        "Boscalid (Endura) at 6-8 oz/A"
+      ],
+      "supplements": {
+        "organic": [
+          "Potassium sulfate for disease resistance",
+          "Bone meal for root development",
+          "Compost for overall plant health",
+          "Seaweed extract for stress tolerance"
+        ],
+        "chemical": [
+          "High-potassium fertilizer (5-10-15)",
+          "Complete NPK with balanced nutrition",
+          "Calcium nitrate for cell strength"
+        ],
+        "micronutrients": [
+          "Copper for enzyme systems",
+          "Zinc for growth regulation",
+          "Manganese for photosynthesis",
+          "Boron for tuber development"
+        ]
+      },
+      "prevention_tips": [
+        "Plant resistant varieties when available",
+        "Practice 3-4 year crop rotation with non-solanaceous crops",
+        "Destroy crop debris after harvest",
+        "Avoid nitrogen over-fertilization",
+        "Use certified disease-free seed potatoes"
+      ],
+      "recovery_time": "2-4 weeks with consistent treatment",
+      "success_rate": "75-85% with proper management",
+      "risk_factors": [
+        "Warm, humid weather conditions",
+        "Heavy dew or frequent rainfall",
+        "Poor air circulation in field",
+        "Nutrient imbalances in soil",
+        "Previous history of early blight"
+      ],
+      "seasonality": [
+        "Mid to late growing season",
+        "Peaks during warm, wet periods",
+        "Can occur from flowering through harvest"
+      ]
+    },
+
+    "Potato_healthy": {
+      "disease_name": "Healthy",
+      "plant_type": "Potato",
+      "severity": "None",
+      "description": "Healthy potato plants showing vigorous growth, deep green foliage, and proper tuber development without signs of disease or stress.",
+      "symptoms": [
+        "Deep green, robust foliage",
+        "Strong, upright stems",
+        "Regular flowering appropriate to variety",
+        "No leaf spots or discoloration",
+        "Proper tuber formation and development"
+      ],
+      "causes": [
+        "Optimal growing conditions",
+        "Proper soil preparation and fertility",
+        "Adequate moisture management",
+        "Good pest and disease prevention"
+      ],
+      "care_recommendations": [
+        "Maintain consistent soil moisture without waterlogging",
+        "Continue regular hilling around plants",
+        "Monitor for Colorado potato beetle and other pests",
+        "Practice good weed management",
+        "Maintain soil pH between 5.0-6.5"
+      ],
+      "treatment_plan": [
+        "Preventive maintenance only",
+        "Regular monitoring for early detection",
+        "Maintain optimal growing conditions"
+      ],
+      "organic_treatments": [
+        "Compost side dressing during hilling",
+        "Compost tea applications for soil health",
+        "Preventive neem oil for pest control"
+      ],
+      "chemical_treatments": [
+        "None required for healthy plants",
+        "Consider preventive fungicide in high-risk areas only"
+      ],
+      "supplements": {
+        "organic": [
+          "Potato-specific organic fertilizer",
+          "Compost for soil structure",
+          "Kelp meal for micronutrients",
+          "Bone meal for phosphorus"
+        ],
+        "chemical": [
+          "Low nitrogen, high potassium fertilizer (5-10-10)",
+          "Calcium nitrate for tuber quality",
+          "Magnesium sulfate if deficiency symptoms appear"
+        ],
+        "micronutrients": [
+          "Boron for tuber development",
+          "Zinc for growth regulation",
+          "Manganese for photosynthesis"
+        ]
+      },
+      "prevention_tips": [
+        "Practice 3-year crop rotation",
+        "Use certified seed potatoes from reputable sources",
+        "Monitor soil pH and adjust as needed",
+        "Destroy volunteer potatoes from previous crops",
+        "Proper storage conditions for seed potatoes"
+      ],
+      "recovery_time": "N/A - Plant is healthy",
+      "success_rate": "100% with continued care",
+      "risk_factors": [
+        "None currently - maintain preventive practices"
+      ],
+      "seasonality": [
+        "All growing seasons with proper management"
+      ]
+    },
+
+    "Potato_Late_blight": {
+      "disease_name": "Late Blight",
+      "plant_type": "Potato",
+      "severity": "Very High",
+      "description": "Late blight is a devastating disease caused by Phytophthora infestans. It can destroy entire potato crops rapidly under favorable conditions and was responsible for the Irish Potato Famine.",
+      "symptoms": [
+        "Pale green, water-soaked spots on leaf tips and margins",
+        "White, cottony fungal growth on undersides of leaves in humid conditions",
+        "Rapid browning and necrosis of leaves and stems",
+        "Dark, firm rot on tubers with reddish-brown discoloration",
+        "Entire plant collapse within days under optimal conditions"
+      ],
+      "causes": [
+        "Phytophthora infestans oomycete (water mold)",
+        "Cool, wet weather conditions (60-70°F with high humidity)",
+        "Infected seed potatoes or volunteer plants",
+        "Spores spread by wind, rain, or contaminated equipment"
+      ],
+      "care_recommendations": [
+        "Immediate removal and destruction of infected plants",
+        "Destroy all infected plant material (do not compost)",
+        "Stop overhead irrigation immediately",
+        "Isolate affected area to prevent spread",
+        "Harvest unaffected tubers early if possible"
+      ],
+      "treatment_plan": [
+        "Begin aggressive fungicide program immediately upon detection",
+        "Apply protectant fungicides before infection when possible",
+        "Remove and destroy all infected plants completely",
+        "Treat soil with appropriate fungicides after harvest",
+        "Implement extended crop rotation (4-5 years)"
+      ],
+      "organic_treatments": [
+        "Copper fungicides (fixed copper formulations)",
+        "Potassium bicarbonate sprays",
+        "Garlic and onion extract applications",
+        "Compost tea to boost plant defenses",
+        "Bacillus subtilis for biological control"
+      ],
+      "chemical_treatments": [
+        "Chlorothalonil (Bravo Ultrex) at 1.4-2.2 lb/A",
+        "Mancozeb (Manzate Max) at 1.5-2 lb/A",
+        "Metalaxyl (Ridomil Gold) at 1-2 pt/A as soil application",
+        "Famoxadone + cymoxanil (Tanos) at 8-10 oz/A",
+        "Fluazinam (Omega) at 3.5-5.8 fl oz/A"
+      ],
+      "supplements": {
+        "organic": [
+          "Potassium boosters for plant strength",
+          "Seaweed extract for stress tolerance",
+          "Compost for overall plant health",
+          "Silicon supplements for cell wall strength"
+        ],
+        "chemical": [
+          "Balanced fertilizer with extra potassium",
+          "Calcium nitrate for cell integrity",
+          "Complete micronutrient package"
+        ],
+        "micronutrients": [
+          "Complete micronutrient blend",
+          "Copper for plant defense",
+          "Manganese for enzyme systems"
+        ]
+      },
+      "prevention_tips": [
+        "Plant resistant varieties when available",
+        "Ensure excellent field drainage",
+        "Use certified disease-free seed potatoes",
+        "Regular scouting during humid, cool weather",
+        "Destroy all volunteer potatoes and nightshade weeds"
+      ],
+      "recovery_time": "4-8 weeks; complete replanting often necessary",
+      "success_rate": "40-60% with immediate, aggressive treatment",
+      "risk_factors": [
+        "Cool temperatures (60-70°F) with high humidity",
+        "Frequent rainfall or heavy dew",
+        "Poor air circulation in field",
+        "Infected seed potatoes",
+        "Presence of volunteer potatoes"
+      ],
+      "seasonality": [
+        "Late summer to early fall",
+        "Peaks during cool, wet periods",
+        "Can occur anytime during growing season with right conditions"
+      ]
+    },
+
+    "Tomato_Target_Spot": {
+      "disease_name": "Target Spot",
+      "plant_type": "Tomato",
+      "severity": "Medium",
+      "description": "Target spot is a fungal disease caused by Corynespora cassiicola that affects tomato leaves, stems, and fruits. It creates characteristic target-like lesions and can cause significant defoliation.",
+      "symptoms": [
+        "Small, dark spots with light centers on leaves",
+        "Concentric rings creating 'target' appearance",
+        "Yellow halos around lesions",
+        "Premature leaf drop starting from bottom",
+        "Sunken, leathery spots on fruits"
+      ],
+      "causes": [
+        "Corynespora cassiicola fungus",
+        "Warm, humid conditions (75-85°F)",
+        "Prolonged leaf wetness",
+        "Poor air circulation",
+        "Infected plant debris in soil"
+      ],
+      "care_recommendations": [
+        "Improve air circulation through proper spacing and pruning",
+        "Remove lower infected leaves regularly",
+        "Avoid overhead watering to reduce leaf wetness",
+        "Practice good sanitation in garden",
+        "Use stake and weave system for better air flow"
+      ],
+      "treatment_plan": [
+        "Begin fungicide applications at first sign of disease",
+        "Regular leaf removal of infected foliage",
+        "Staking plants for improved air circulation",
+        "Monitor humidity levels and adjust practices accordingly",
+        "Continue treatment until conditions become unfavorable"
+      ],
+      "organic_treatments": [
+        "Copper fungicide sprays every 7-10 days",
+        "Baking soda sprays (1 tbsp per gallon of water)",
+        "Milk solution (1 part milk to 9 parts water)",
+        "Neem oil applications for fungal suppression",
+        "Compost tea foliar sprays"
+      ],
+      "chemical_treatments": [
+        "Chlorothalonil (Bravo Weather Stik) at 1.5-2 pt/A",
+        "Azoxystrobin (Quadris) at 6.2-15.4 fl oz/A",
+        "Boscalid (Endura) at 6-8 oz/A",
+        "Pyraclostrobin (Cabrio EG) at 8-12 oz/A",
+        "Fluopyram (Luna Privilege) at 4-6.75 fl oz/A"
+      ],
+      "supplements": {
+        "organic": [
+          "Compost tea for microbial diversity",
+          "Fish emulsion for nitrogen",
+          "Kelp extract for stress resistance",
+          "Worm castings for soil health"
+        ],
+        "chemical": [
+          "Calcium nitrate for fruit quality",
+          "Balanced NPK fertilizer",
+          "Potassium sulfate for disease resistance"
+        ],
+        "micronutrients": [
+          "Calcium for cell wall strength",
+          "Magnesium for chlorophyll production",
+          "Boron for fruit development"
+        ]
+      },
+      "prevention_tips": [
+        "Use disease-resistant tomato varieties",
+        "Proper plant spacing (24-36 inches apart)",
+        "Avoid overhead irrigation",
+          "Remove plant debris after harvest",
+        "Practice 3-year crop rotation"
+      ],
+      "recovery_time": "3-5 weeks with consistent treatment",
+      "success_rate": "70-80% with proper management",
+      "risk_factors": [
+        "High humidity (>80%)",
+        "Warm temperatures",
+        "Poor air circulation",
+        "Overhead watering",
+        "Dense plant canopy"
+      ],
+      "seasonality": [
+        "Mid to late growing season",
+        "Peaks during warm, humid periods",
+        "More common in greenhouse production"
+      ]
+    },
+
+    "Tomato_Tomato_mosaic_virus": {
+      "disease_name": "Tomato Mosaic Virus",
+      "plant_type": "Tomato",
+      "severity": "High",
+      "description": "Tomato mosaic virus (ToMV) is a highly contagious viral disease that affects tomato plants worldwide. It causes mosaic patterns, leaf distortion, and significant yield reduction.",
+      "symptoms": [
+        "Light and dark green mosaic patterns on leaves",
+        "Leaf curling and distortion",
+        "Stunted plant growth",
+        "Reduced fruit size and yield",
+        "Fruit discoloration and internal browning"
+      ],
+      "causes": [
+        "Tobamovirus infection",
+        "Mechanical transmission through contaminated tools",
+        "Infected seeds or transplants",
+        "Contact with infected plant sap",
+        "Contaminated soil or debris"
+      ],
+      "care_recommendations": [
+        "Remove and destroy infected plants immediately",
+        "Sanitize all tools and equipment with 10% bleach solution",
+        "Control aphid populations that can spread virus",
+        "Avoid smoking near tomato plants (tobacco can carry virus)",
+        "Wash hands thoroughly before handling plants"
+      ],
+      "treatment_plan": [
+        "No cure available - focus on prevention and containment",
+        "Remove infected plants as soon as detected",
+        "Soil solarization during hot summer months",
+        "Implement strict sanitation protocols",
+        "Vector control for aphids and other insects"
+      ],
+      "organic_treatments": [
+        "Milk spray (may reduce virus transmission)",
+        "Plant resistance inducers (salicylic acid products)",
+        "Beneficial insects for aphid control",
+        "Garlic barrier sprays for insect repellent",
+        "Compost tea to support plant health"
+      ],
+      "chemical_treatments": [
+        "No effective chemical treatment for viruses",
+        "Insecticides for vector control (imidacloprid, etc.)",
+        "Disinfectants for tool sanitation",
+        "Soil fumigants in commercial settings only"
+      ],
+      "supplements": {
+        "organic": [
+          "Seaweed extract for plant vigor",
+          "Compost for overall health",
+          "Fish emulsion for nutrition",
+          "Humic acids for stress tolerance"
+        ],
+        "chemical": [
+          "Balanced fertilizer to support health",
+          "Complete micronutrient package",
+          "Calcium nitrate for fruit quality"
+        ],
+        "micronutrients": [
+          "General micronutrient support",
+          "Zinc for enzyme systems",
+          "Manganese for photosynthesis"
+        ]
+      },
+      "prevention_tips": [
+        "Use virus-free certified seeds",
+        "Wash hands with soap before handling plants",
+        "Control weed hosts around garden",
+        "Plant resistant varieties (Tm-2 gene)",
+        "Avoid saving seeds from infected plants"
+      ],
+      "recovery_time": "No recovery - remove and replace plants",
+      "success_rate": "0% recovery - prevention only approach",
+      "risk_factors": [
+        "Using infected seeds or transplants",
+        "Poor sanitation practices",
+        "Aphid infestations",
+        "Working with plants when wet",
+        "Tobacco use near plants"
+      ],
+      "seasonality": [
+        "Can occur throughout growing season",
+        "More severe in warm conditions",
+        "Persists in soil and plant debris year-round"
+      ]
+    },
+
+    "Tomato_Tomato_YellowLeaf_Curl_Virus": {
+      "disease_name": "Yellow Leaf Curl Virus",
+      "plant_type": "Tomato",
+      "severity": "Very High",
+      "description": "Tomato yellow leaf curl virus (TYLCV) is a devastating geminivirus transmitted by whiteflies. It causes severe stunting, leaf curling, and yellowing, often leading to complete crop loss.",
+      "symptoms": [
+        "Upward curling of leaves with yellow margins",
+        "Severe stunting of plant growth",
+        "Yellowing of leaf margins and interveinal areas",
+        "Reduced flowering and fruit set",
+        "Small, deformed fruits when produced"
+      ],
+      "causes": [
+        "Geminivirus infection (TYLCV)",
+        "Transmission by silverleaf whitefly (Bemisia tabaci)",
+        "Infected transplants or weeds",
+        "Movement of infected plant material",
+        "Lack of crop rotation"
+      ],
+      "care_recommendations": [
+        "Immediate removal and destruction of infected plants",
+        "Implement aggressive whitefly control program",
+        "Use physical barriers like fine mesh netting",
+        "Plant TYLCV-resistant varieties when available",
+        "Monitor whitefly populations regularly"
+      ],
+      "treatment_plan": [
+        "No cure available for infected plants",
+        "Aggressive whitefly management program",
+        "Remove infected plants promptly to reduce virus source",
+        "Soil replacement in container growing situations",
+        "Extended break from tomato cultivation in severe cases"
+      ],
+      "organic_treatments": [
+        "Neem oil for whitefly control",
+        "Insecticidal soaps for whitefly management",
+        "Reflective mulches to deter whiteflies",
+        "Companion planting with marigolds or basil",
+        "Yellow sticky traps for monitoring and control"
+      ],
+      "chemical_treatments": [
+        "Imidacloprid (Admire Pro) for systemic whitefly control",
+        "Thiamethoxam (Platinum) for soil application",
+        "Dinotefuran (Safari) for foliar application",
+        "Pyriproxyfen (Distance) for insect growth regulation",
+        "Spirotetramat (Movento) for systemic control"
+      ],
+      "supplements": {
+        "organic": [
+          "Seaweed extract to support plant vigor",
+          "Compost tea for microbial support",
+          "Fish emulsion for nutrition",
+          "Silicon supplements for plant defense"
+        ],
+        "chemical": [
+          "Balanced fertilizer to maintain plant health",
+          "Complete micronutrient package",
+          "Calcium nitrate for fruit development"
+        ],
+        "micronutrients": [
+          "Complete micronutrient blend",
+          "Zinc for enzyme function",
+          "Manganese for photosynthesis"
+        ]
+      },
+      "prevention_tips": [
+        "Use TYLCV-resistant varieties (TY series)",
+        "Install fine mesh netting (50+ mesh) over plants",
+        "Monitor for whiteflies with yellow sticky cards",
+        "Remove weed hosts (nightshade family)",
+        "Practice area-wide whitefly management"
+      ],
+      "recovery_time": "No recovery - replace with resistant varieties",
+      "success_rate": "0% recovery - prevention is essential",
+      "risk_factors": [
+        "High whitefly populations",
+        "Warm temperatures favoring whitefly activity",
+        "Growing susceptible tomato varieties",
+        "Proximity to infected fields or gardens",
+        "Lack of physical barriers"
+      ],
+      "seasonality": [
+        "Warm seasons when whiteflies are active",
+        "Peaks in late summer and fall",
+        "Year-round in greenhouse conditions"
+      ]
+    },
+
+    "Tomato_Bacterial_spot": {
+      "disease_name": "Bacterial Spot",
+      "plant_type": "Tomato",
+      "severity": "High",
+      "description": "Bacterial spot of tomato is caused by Xanthomonas species and results in spots on leaves, stems, and fruits. It can cause significant yield loss and reduce fruit quality.",
+      "symptoms": [
+        "Small, water-soaked spots on leaves",
+        "Spots become dark brown with yellow halos",
+        "Leaf yellowing and premature defoliation",
+        "Raised, scabby lesions on fruits",
+        "Stem lesions and cankers"
+      ],
+      "causes": [
+        "Xanthomonas campestris pv. vesicatoria",
+        "Warm, rainy weather conditions",
+        "Overhead irrigation spreading bacteria",
+        "Infected seeds or transplants",
+        "Working with plants when wet"
+      ],
+      "care_recommendations": [
+        "Remove infected leaves and plants promptly",
+        "Avoid overhead watering to prevent spread",
+        "Improve air circulation through proper spacing",
+        "Practice strict tool sanitation",
+        "Use drip irrigation instead of sprinklers"
+      ],
+      "treatment_plan": [
+        "Begin copper bactericide applications immediately",
+        "Remove severely infected plants to reduce inoculum",
+        "Implement extended crop rotation (2-3 years)",
+        "Consider soil treatment options in severe cases",
+        "Monitor weather conditions for disease-favorable periods"
+      ],
+      "organic_treatments": [
+        "Copper-based sprays (fixed copper formulations)",
+        "Bacillus subtilis products (Serenade ASO)",
+        "Horsetail tea spray for silica content",
+        "Garlic and ginger extract applications",
+        "Compost tea for competitive exclusion"
+      ],
+      "chemical_treatments": [
+        "Copper hydroxide (Kocide 3000) at 0.75-1.5 lb/A",
+        "Streptomycin (Agri-Strep) at 0.5-1 lb/A",
+        "Oxytetracycline (FireLine 17) at 0.5-0.75 lb/A",
+        "Mancozeb + copper combinations",
+        "Acibenzolar-S-methyl (Actigard 50WG) for systemic resistance"
+      ],
+      "supplements": {
+        "organic": [
+          "Compost tea for microbial diversity",
+          "Fish emulsion for nitrogen",
+          "Seaweed extract for stress tolerance",
+          "Kelp meal for micronutrients"
+        ],
+        "chemical": [
+          "Balanced NPK with extra calcium",
+          "Calcium nitrate for cell strength",
+          "Potassium sulfate for disease resistance"
+        ],
+        "micronutrients": [
+          "Calcium for cell wall integrity",
+          "Boron for cell development",
+          "Copper for plant defense"
+        ]
+      },
+      "prevention_tips": [
+        "Use disease-free certified seeds",
+        "Hot water seed treatment (122°F for 25 minutes)",
+        "Avoid working with plants when foliage is wet",
+        "Maintain proper plant spacing (24-36 inches)",
+        "Control weed hosts around garden"
+      ],
+      "recovery_time": "4-6 weeks with aggressive treatment",
+      "success_rate": "50-70% with early intervention",
+      "risk_factors": [
+        "Warm temperatures (75-90°F)",
+        "High humidity or frequent rainfall",
+        "Overhead irrigation",
+        "Poor air circulation",
+        "Infected seed sources"
+      ],
+      "seasonality": [
+        "Spring and summer months",
+        "Peaks during warm, wet periods",
+        "Can occur throughout growing season"
+      ]
+    },
+
+    "Tomato_Early_blight": {
+      "disease_name": "Early Blight",
+      "plant_type": "Tomato",
+      "severity": "Medium",
+      "description": "Early blight is a common fungal disease caused by Alternaria solani. It typically starts on lower leaves and can progress upward, causing defoliation and reduced yields.",
+      "symptoms": [
+        "Small, dark spots with concentric rings on lower leaves",
+        "Yellow halos around lesions",
+        "Premature yellowing and dropping of lower leaves",
+        "Lesions on stems and fruits in severe cases",
+        "Target-like appearance on affected tissues"
+      ],
+      "causes": [
+        "Alternaria solani fungus",
+        "Warm, humid conditions with frequent dew",
+        "Splashing water from rain or irrigation",
+        "Poor plant nutrition, especially potassium deficiency",
+        "Infected plant debris in soil"
+      ],
+      "care_recommendations": [
+        "Remove lower infected leaves regularly",
+        "Improve air circulation through proper spacing and pruning",
+        "Mulch around plants to prevent soil splash",
+        "Avoid overhead watering",
+        "Stake plants for better air movement"
+      ],
+      "treatment_plan": [
+        "Begin fungicide applications at first signs of disease",
+        "Repeat applications every 7-14 days based on weather",
+        "Regular pruning of affected leaves",
+        "Monitor disease progression weekly",
+        "Adjust spray schedule based on disease pressure"
+      ],
+      "organic_treatments": [
+        "Copper fungicide sprays every 7-10 days",
+        "Baking soda spray (1 tbsp per gallon of water)",
+        "Milk solution (1:9 ratio with water)",
+        "Compost tea foliar spray every 14 days",
+        "Neem oil applications for fungal suppression"
+      ],
+      "chemical_treatments": [
+        "Chlorothalonil (Bravo Weather Stik) at 1.5-2 pt/A",
+        "Mancozeb (Dithane F-45) at 1.5-2 lb/A",
+        "Azoxystrobin (Quadris) at 6.2-15.4 fl oz/A",
+        "Penthiopyrad (Fontelis) at 16-24 fl oz/A",
+        "Cyprodinil + fludioxonil (Switch 62.5WG) at 11-14 oz/A"
+      ],
+      "supplements": {
+        "organic": [
+          "Kelp extract for stress resistance",
+          "Compost for overall health",
+          "Worm castings for soil biology",
+          "Fish emulsion for nitrogen"
+        ],
+        "chemical": [
+          "Calcium nitrate for fruit quality",
+          "Balanced fertilizer (5-10-10)",
+          "Potassium sulfate for disease resistance"
+        ],
+        "micronutrients": [
+          "Calcium for cell walls",
+          "Magnesium for chlorophyll",
+          "Boron for fruit development"
+        ]
+      },
+      "prevention_tips": [
+        "Plant resistant varieties when available",
+        "Practice 3-year crop rotation",
+        "Remove plant debris after harvest",
+        "Maintain proper plant spacing",
+        "Avoid nitrogen over-fertilization"
+      ],
+      "recovery_time": "3-4 weeks with consistent treatment",
+      "success_rate": "75-85% with proper management",
+      "risk_factors": [
+        "Warm, humid weather",
+        "Frequent leaf wetness",
+        "Poor air circulation",
+        "Nutrient imbalances",
+        "Previous history of early blight"
+      ],
+      "seasonality": [
+        "Mid to late growing season",
+        "Peaks during warm, wet periods",
+        "Can occur from flowering through harvest"
+      ]
+    },
+
+    "Tomato_healthy": {
+      "disease_name": "Healthy",
+      "plant_type": "Tomato",
+      "severity": "None",
+      "description": "Healthy tomato plant exhibiting vigorous growth, deep green foliage, proper flowering, and fruit development without signs of disease or nutrient deficiencies.",
+      "symptoms": [
+        "Deep green, turgid leaves without spots",
+        "Strong, upright growth habit",
+        "Regular flowering and fruit set",
+        "No leaf curling or discoloration",
+        "Proper fruit development and ripening"
+      ],
+      "causes": [
+        "Optimal growing conditions",
+        "Proper soil preparation and fertility",
+        "Adequate water management",
+        "Effective pest and disease prevention"
+      ],
+      "care_recommendations": [
+        "Continue current care practices and monitoring",
+        "Maintain proper watering schedule (consistent moisture)",
+        "Apply balanced fertilization according to plant needs",
+        "Regular scouting for early pest detection",
+        "Maintain soil pH between 6.0-6.8"
+      ],
+      "treatment_plan": [
+        "No treatment needed - focus on preventive maintenance",
+        "Continue regular monitoring program",
+        "Maintain optimal growing conditions"
+      ],
+      "organic_treatments": [
+        "Preventive neem oil sprays every 14-21 days",
+        "Compost tea as soil drench monthly",
+        "Beneficial insect habitat development"
+      ],
+      "chemical_treatments": [
+        "None required for healthy plants",
+        "Consider preventive fungicide only in high-risk situations"
+      ],
+      "supplements": {
+        "organic": [
+          "Compost (2-3 inches as mulch)",
+          "Fish emulsion for nitrogen",
+          "Seaweed extract for stress resistance",
+          "Bone meal for phosphorus"
+        ],
+        "chemical": [
+          "Tomato-specific fertilizer",
+          "Calcium nitrate for blossom end rot prevention",
+          "Epsom salt for magnesium if needed"
+        ],
+        "micronutrients": [
+          "Calcium for fruit quality",
+          "Boron for flower development",
+          "Iron for chlorophyll production"
+        ]
+      },
+      "prevention_tips": [
+        "Maintain good air circulation through proper spacing",
+        "Regular pruning of lower leaves",
+        "Soil testing every 1-2 years",
+        "Crop rotation practice (3-year minimum)",
+        "Keep garden clean of plant debris"
+      ],
+      "recovery_time": "N/A - Plant is healthy",
+      "success_rate": "100% with continued care",
+      "risk_factors": [
+        "None currently - maintain preventive measures"
+      ],
+      "seasonality": [
+        "All growing seasons with proper management"
+      ]
+    },
+
+    "Tomato_Late_blight": {
+      "disease_name": "Late Blight",
+      "plant_type": "Tomato",
+      "severity": "Very High",
+      "description": "Late blight is a devastating disease caused by Phytophthora infestans. It can destroy tomato plants rapidly under cool, wet conditions and requires immediate action.",
+      "symptoms": [
+        "Large, water-soaked spots on leaves and stems",
+        "White, cottony fungal growth on undersides of leaves in high humidity",
+        "Rapid browning and collapse of leaves and stems",
+        "Firm, brown lesions on fruits with greasy appearance",
+        "Complete plant collapse within days under optimal conditions"
+      ],
+      "causes": [
+        "Phytophthora infestans oomycete",
+        "Cool, wet weather (60-70°F with high humidity)",
+        "Infected transplants or potato debris",
+        "Spores spread by wind, rain, or contaminated equipment",
+        "Poor air circulation and overhead watering"
+      ],
+      "care_recommendations": [
+        "Immediate action required upon detection",
+        "Remove and destroy infected plants completely",
+        "Isolate affected area to prevent spread",
+        "Stop all overhead watering immediately",
+        "Harvest unaffected fruits early if possible"
+      ],
+      "treatment_plan": [
+        "Begin aggressive fungicide program immediately",
+        "Apply protectant fungicides before infection when possible",
+        "Complete removal of infected plants and debris",
+        "Soil treatment after season completion",
+        "Extended break from tomato and potato cultivation"
+      ],
+      "organic_treatments": [
+        "Copper fungicides (fixed copper formulations)",
+        "Potassium bicarbonate sprays",
+        "Garlic and onion extract applications",
+        "Compost tea to boost plant defenses",
+        "Bacillus subtilis for biological control"
+      ],
+      "chemical_treatments": [
+        "Chlorothalonil (Bravo Weather Stik) at 1.5-2 pt/A",
+        "Mancozeb (Manzate Max) at 1.5-2 lb/A",
+        "Metalaxyl (Ridomil Gold) at 1-2 pt/A",
+        "Famoxadone + cymoxanil (Tanos) at 8-10 oz/A",
+        "Fluopicolide (Presidio) at 3-4 fl oz/A"
+      ],
+      "supplements": {
+        "organic": [
+          "Potassium boosters for plant strength",
+          "Seaweed extract for stress tolerance",
+          "Compost for overall health",
+          "Silicon supplements for cell walls"
+        ],
+        "chemical": [
+          "Balanced fertilizer with extra potassium",
+          "Calcium nitrate for fruit quality",
+          "Complete micronutrient package"
+        ],
+        "micronutrients": [
+          "Complete micronutrient blend",
+          "Copper for plant defense",
+          "Manganese for enzyme function"
+        ]
+      },
+      "prevention_tips": [
+        "Plant resistant varieties when available",
+        "Ensure excellent drainage in growing area",
+        "Use certified disease-free transplants",
+        "Regular monitoring during cool, wet weather",
+        "Destroy all plant debris after harvest"
+      ],
+      "recovery_time": "4-8 weeks; complete replanting often necessary",
+      "success_rate": "30-50% with immediate, aggressive treatment",
+      "risk_factors": [
+        "Cool temperatures (60-70°F) with high humidity",
+        "Frequent rainfall or heavy dew",
+        "Poor air circulation",
+        "Infected transplants or nearby potatoes",
+        "Overhead irrigation systems"
+      ],
+      "seasonality": [
+        "Late summer to early fall",
+        "Peaks during cool, wet periods",
+        "Can occur anytime during growing season with right conditions"
+      ]
+    },
+
+    "Tomato_Leaf_Mold": {
+      "disease_name": "Leaf Mold",
+      "plant_type": "Tomato",
+      "severity": "Medium",
+      "description": "Leaf mold is a fungal disease caused by Passalora fulva that primarily affects greenhouse tomatoes but can occur in field production under high humidity conditions.",
+      "symptoms": [
+        "Pale green to yellow spots on upper leaf surfaces",
+        "Velvety, olive-green to brown mold on lower leaf surfaces",
+        "Leaf curling and eventual necrosis",
+        "Reduced photosynthesis and plant vigor",
+        "Fruit infection in severe cases"
+      ],
+      "causes": [
+        "Passalora fulva (formerly Fulvia fulva) fungus",
+        "High humidity (>85%) with moderate temperatures",
+        "Poor air circulation and dense plant canopy",
+        "Infected plant debris or soil",
+        "Contaminated greenhouse structures"
+      ],
+      "care_recommendations": [
+        "Improve air circulation through proper spacing and pruning",
+        "Reduce humidity levels through ventilation",
+        "Remove infected leaves promptly",
+        "Avoid overhead watering to reduce leaf wetness",
+        "Practice strict sanitation in greenhouse environments"
+      ],
+      "treatment_plan": [
+        "Begin fungicide applications at first sign of disease",
+        "Regular pruning to improve air flow",
+        "Humidity control measures implementation",
+        "Sanitation of growing area and equipment",
+        "Monitor environmental conditions closely"
+      ],
+      "organic_treatments": [
+        "Baking soda sprays (1 tbsp per gallon of water)",
+        "Milk solution (1:9 ratio with water)",
+        "Compost tea for competitive exclusion",
+        "Sulfur dust or sprays",
+        "Potassium bicarbonate applications"
+      ],
+      "chemical_treatments": [
+        "Chlorothalonil (Bravo Weather Stik) at 1.5-2 pt/A",
+        "Mancozeb (Dithane F-45) at 1.5-2 lb/A",
+        "Azoxystrobin (Quadris) at 6.2-15.4 fl oz/A",
+        "Pyraclostrobin (Cabrio EG) at 8-12 oz/A",
+        "Cyprodinil (Vangard) at 5-10 oz/A"
+      ],
+      "supplements": {
+        "organic": [
+          "Seaweed extract for plant vigor",
+          "Compost tea for microbial diversity",
+          "Fish emulsion for nutrition",
+          "Kelp meal for stress resistance"
+        ],
+        "chemical": [
+          "Balanced fertilizer for overall health",
+          "Calcium nitrate for cell strength",
+          "Potassium sulfate for disease resistance"
+        ],
+        "micronutrients": [
+          "General micronutrient blend",
+          "Manganese for enzyme systems",
+          "Zinc for growth regulation"
+        ]
+      },
+      "prevention_tips": [
+        "Proper plant spacing for good air movement",
+        "Good ventilation in greenhouse environments",
+        "Avoid working with plants when foliage is wet",
+        "Remove crop debris after harvest",
+        "Use resistant varieties when available"
+      ],
+      "recovery_time": "3-5 weeks with proper treatment",
+      "success_rate": "70-80% with environmental management",
+      "risk_factors": [
+        "High humidity environments",
+        "Poor air circulation",
+        "Dense plant canopy",
+        "Overhead irrigation",
+        "Contaminated growing structures"
+      ],
+      "seasonality": [
+        "Can occur year-round in greenhouses",
+        "Field production during humid periods",
+        "More common in spring and fall"
+      ]
+    },
+
+    "Tomato_Septoria_leaf_spot": {
+      "disease_name": "Septoria Leaf Spot",
+      "plant_type": "Tomato",
+      "severity": "Medium",
+      "description": "Septoria leaf spot is a common fungal disease caused by Septoria lycopersici. It primarily affects leaves, causing numerous small spots that can lead to significant defoliation.",
+      "symptoms": [
+        "Small, circular spots with dark brown margins and light centers",
+        "Tiny black specks (pycnidia) in center of spots",
+        "Yellowing of affected leaves followed by browning",
+        "Premature defoliation starting from bottom of plant",
+        "Reduced fruit size and sunscald due to defoliation"
+      ],
+      "causes": [
+        "Septoria lycopersici fungus",
+        "Warm, humid weather with frequent rainfall",
+        "Splashing water from rain or irrigation",
+        "Infected plant debris in soil",
+        "Contaminated tools or equipment"
+      ],
+      "care_recommendations": [
+        "Remove infected leaves promptly as they appear",
+        "Improve air circulation through proper spacing",
+        "Mulch around plants to prevent soil splash",
+        "Avoid overhead watering",
+        "Stake plants for better air movement"
+      ],
+      "treatment_plan": [
+        "Begin fungicide applications every 7-10 days",
+        "Regular removal of affected leaves",
+        "Staking for improved air circulation",
+        "Monitor lower leaves regularly for new spots",
+        "Continue treatment until conditions become unfavorable"
+      ],
+      "organic_treatments": [
+        "Copper fungicide sprays every 7-10 days",
+        "Baking soda spray (1 tbsp per gallon of water)",
+        "Neem oil applications for fungal suppression",
+        "Compost tea foliar spray",
+        "Sulfur dust or sprays"
+      ],
+      "chemical_treatments": [
+        "Chlorothalonil (Bravo Weather Stik) at 1.5-2 pt/A",
+        "Mancozeb (Dithane F-45) at 1.5-2 lb/A",
+        "Azoxystrobin (Quadris) at 6.2-15.4 fl oz/A",
+        "Boscalid (Endura) at 6-8 oz/A",
+        "Pyraclostrobin (Headline) at 6-12 fl oz/A"
+      ],
+      "supplements": {
+        "organic": [
+          "Compost for overall plant health",
+          "Fish emulsion for nitrogen",
+          "Seaweed extract for stress tolerance",
+          "Worm castings for soil biology"
+        ],
+        "chemical": [
+          "Balanced NPK fertilizer",
+          "Calcium nitrate for fruit quality",
+          "Potassium sulfate for disease resistance"
+        ],
+        "micronutrients": [
+          "Complete micronutrient blend",
+          "Manganese for photosynthesis",
+          "Zinc for enzyme systems"
+        ]
+      },
+      "prevention_tips": [
+        "Practice 2-3 year crop rotation",
+        "Remove and destroy plant debris after harvest",
+        "Use drip irrigation instead of overhead",
+        "Plant resistant varieties when available",
+        "Sanitize tools and stakes between seasons"
+      ],
+      "recovery_time": "3-4 weeks with consistent treatment",
+      "success_rate": "75-85% with proper management",
+      "risk_factors": [
+        "Warm, humid weather conditions",
+        "Frequent rainfall or overhead irrigation",
+        "Poor air circulation",
+        "Infected plant debris in soil",
+        "High plant density"
+      ],
+      "seasonality": [
+        "Mid to late growing season",
+        "Peaks during warm, wet periods",
+        "Can occur from early summer through fall"
+      ]
+    },
+
+    "Tomato_Spider_mites_Two_spotted_spider_mite": {
+      "disease_name": "Two-Spotted Spider Mite",
+      "plant_type": "Tomato",
+      "severity": "Medium to High",
+      "description": "Two-spotted spider mites (Tetranychus urticae) are tiny arachnids that feed on plant sap, causing stippling, yellowing, and webbing. They thrive in hot, dry conditions.",
+      "symptoms": [
+        "Fine stippling (tiny yellow dots) on upper leaf surfaces",
+        "Leaf yellowing, bronzing, or silvering",
+        "Fine webbing on undersides of leaves and between stems",
+        "Leaf curling and eventual drop in severe infestations",
+        "Reduced plant vigor and fruit production"
+      ],
+      "causes": [
+        "Tetranychus urticae spider mite infestation",
+        "Hot, dry conditions favoring mite reproduction",
+        "Dusty conditions that disrupt natural predators",
+        "Overuse of broad-spectrum insecticides",
+        "Introduction on infected plants or clothing"
+      ],
+      "care_recommendations": [
+        "Increase humidity around plants through misting",
+        "Remove heavily infested leaves promptly",
+        "Regular water spraying to dislodge mites",
+        "Monitor undersides of leaves regularly with hand lens",
+        "Avoid broad-spectrum insecticides that kill natural enemies"
+      ],
+      "treatment_plan": [
+        "Begin miticide applications when mites are detected",
+        "Regular monitoring of population levels",
+        "Biological control introduction if available",
+        "Environmental modifications to reduce mite favorability",
+        "Repeat treatments as needed based on monitoring"
+      ],
+      "organic_treatments": [
+        "Neem oil sprays every 5-7 days",
+        "Insecticidal soap applications",
+        "Rosemary oil miticide",
+        "Predatory mite release (Phytoseiulus persimilis)",
+        "Horticultural oil sprays"
+      ],
+      "chemical_treatments": [
+        "Abamectin (Agri-Mek SC) at 1.75-3.5 fl oz/A",
+        "Bifenazate (Acramite 50WS) at 0.75-1 lb/A",
+        "Spiromesifen (Oberon 2SC) at 8.5-17 fl oz/A",
+        "Hexythiazox (Savey 50DF) at 3-6 oz/A",
+        "Etoxazole (Zeal 72WS) at 2-3 oz/A"
+      ],
+      "supplements": {
+        "organic": [
+          "Seaweed extract for plant vigor during stress",
+          "Compost tea for overall plant health",
+          "Fish emulsion for nutrition",
+          "Silicon supplements for plant defense"
+        ],
+        "chemical": [
+          "Balanced fertilizer to support recovery",
+          "Complete micronutrient package",
+          "Calcium nitrate for cell strength"
+        ],
+        "micronutrients": [
+          "Silicon for enhanced plant defense",
+          "Magnesium for chlorophyll production",
+          "Iron for photosynthesis"
+        ]
+      },
+      "prevention_tips": [
+        "Regular monitoring of leaf undersides with hand lens",
+        "Maintain proper humidity levels (40-60%)",
+        "Avoid dust buildup on leaves",
+        "Introduce beneficial insects preventively",
+        "Weed control to eliminate alternate hosts"
+      ],
+      "recovery_time": "2-3 weeks with proper mite control",
+      "success_rate": "80-90% with early detection and treatment",
+      "risk_factors": [
+        "Hot, dry environmental conditions",
+        "Dusty growing conditions",
+        "Overuse of certain pesticides",
+        "Lack of natural enemies",
+        "Water stress in plants"
+      ],
+      "seasonality": [
+        "Peaks in hot, dry summer months",
+        "Can occur year-round in greenhouse production",
+        "More severe during drought conditions"
+      ]
+    }
+  },
+  "metadata": {
+    "version": "2.0",
+    "last_updated": "2024-01-15",
+    "total_diseases": 15,
+    "plant_types": ["Pepper", "Potato", "Tomato"],
+    "severity_levels": ["None", "Medium", "High", "Very High"]
+  }
+}
